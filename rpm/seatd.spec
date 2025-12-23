@@ -1,7 +1,7 @@
 %global libseat_sover   1
 %global _hardened_build 1
 
-%bcond_without  server
+%bcond_with  server
 
 Name:           seatd
 Version:        0.9.1
