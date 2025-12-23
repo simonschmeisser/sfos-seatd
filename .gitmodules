@@ -1,0 +1,3 @@
+[submodule "seatd"]
+	path = seatd
+	url = https://git.sr.ht/~kennylevinsen/seatd
