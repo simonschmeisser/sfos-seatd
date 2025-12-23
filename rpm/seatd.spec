@@ -57,7 +57,7 @@ developing applications that use libseat.
 
 
 %prep
-%autosetup
+%autosetup -p 1 -n %{name}-%{version}/%{name}
 
 
 %build
